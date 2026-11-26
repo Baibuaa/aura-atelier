@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA ATELIER PARFUMS — ร้านน้ำหอมลักชัวรี</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="announcement-bar">
+    <span>✦ ส่งฟรีทั่วประเทศเมื่อช้อปครบ ฿2,500 ✦ แถมฟรี Sample ขนาดทดลอง 2 ชิ้นทุกออเดอร์</span>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-logo" aria-label="Aura Atelier Parfums">
+        <span class="brand-main">AURA ATELIER</span>
+        <span class="brand-sub">PARFUMS · PARIS &amp; BANGKOK</span>
+      </a>
+
+      <nav class="nav-links" aria-label="เมนูหลัก">
+        <a href="#catalog" data-filter="all">คอลเลกชันทั้งหมด</a>
+        <a href="#catalog" data-filter="woody">ไม้หอม &amp; อูด</a>
+        <a href="#catalog" data-filter="floral">ฟลอรัลหรูหรา</a>
+        <a href="#catalog" data-filter="citrus">ซิตรัสสดชื่น</a>
+        <a href="#catalog" data-filter="amber">แอมเบอร์ &amp; สไปซ์</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="searchToggleBtn" aria-label="ค้นหาน้ำหอม">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="เปิดตะกร้าสินค้า">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span>ตะกร้า</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-drawer" id="searchDrawer">
+      <div class="container search-inner">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="ค้นหาชื่อกลิ่น, โน้ตน้ำหอม เช่น ไม้จันทน์, กุหลาบ, วานิลลา, เบอร์กาม็อต..."
+          autocomplete="off"
+        />
+        <button type="button" class="clear-search-btn" id="clearSearchBtn">ล้างค่า</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <p class="eyebrow">AUTUMN / WINTER COLLECTION · 2026</p>
+        <h1 class="hero-title">กลิ่นหอมที่สะท้อนตัวตน<br /><em>ในทุกช่วงเวลาสำคัญ</em></h1>
+        <p class="hero-desc">
+          น้ำหอมระดับ Niche Extrait de Parfum รังสรรค์อย่างประณีตด้วยวัตถุดิบหายากจากแหล่งต้นกำเนิด
+          ติดทนนาน 8–12 ชั่วโมง พร้อมให้คุณเลือกขนาดขวดและค้นหากลิ่นที่ใช่สำหรับอารมณ์ของคุณ
+        </p>
+        <div class="hero-cta-group">
+          <a href="#catalog" class="btn btn-primary">เลือกชมคอลเลกชัน</a>
+          <button type="button" class="btn btn-outline" id="featuredQuickBtn">ดูกลิ่นขายดีอันดับ 1</button>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <strong>28%</strong>
+            <span>ความเข้มข้น Extrait</span>
+          </div>
+          <div>
+            <strong>8–12 ชม.</strong>
+            <span>ความติดทนบนผิว</span>
+          </div>
+          <div>
+            <strong>Cruelty-Free</strong>
+            <span>ปราศจากการทดลองสัตว์</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="bottle-showcase">
+          <div class="bottle-badge">BESTSELLER · NO. 01</div>
+          <div class="bottle-art">
+            <div class="bottle-cap"></div>
+            <div class="bottle-neck"></div>
+            <div class="bottle-glass">
+              <div class="bottle-label">
+                <span>AURA ATELIER</span>
+                <strong>VELVET OUD</strong>
+                <small>EXTRAIT · 100 ML</small>
+              </div>
+            </div>
+          </div>
+          <div class="hero-bottle-caption">
+            <div>
+              <h3>Velvet Oud &amp; Smoked Amber</h3>
+              <p>ไม้กฤษณารมควัน · กุหลาบดามัสก์ · วานิลลา</p>
+            </div>
+            <button type="button" class="btn btn-sm btn-primary" onclick="openQuickView('velvet-oud')">ดูรายละเอียด</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mood-section">
+    <div class="container">
+      <div class="section-head compact">
+        <p class="eyebrow">SCENT BY MOOD</p>
+        <h2>เลือกกลิ่นตามบรรยากาศและสไตล์ของคุณ</h2>
+      </div>
+      <div class="mood-pills" id="moodPills">
+        <button type="button" class="mood-pill active" data-mood="all">ทั้งหมด</button>
+        <button type="button" class="mood-pill" data-mood="evening">ออกงานกลางคืน / เย้ายวน</button>
+        <button type="button" class="mood-pill" data-mood="office">ทำงาน / สุภาพมั่นใจ</button>
+        <button type="button" class="mood-pill" data-mood="fresh">วันสบายๆ / สดชื่นโปร่ง</button>
+        <button type="button" class="mood-pill" data-mood="cozy">อบอุ่นผ่อนคลาย / หน้าหนาว</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="catalog-section" id="catalog">
+    <div class="container">
+      <div class="catalog-toolbar">
+        <div>
+          <p class="eyebrow">CURATED FRAGRANCES</p>
+          <h2 id="catalogHeading">น้ำหอมทั้งหมด</h2>
+        </div>
+
+        <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="หมวดหมู่น้ำหอม">
+          <button type="button" class="cat-tab active" data-category="all">ทั้งหมด</button>
+          <button type="button" class="cat-tab" data-category="woody">ไม้หอม &amp; อูด</button>
+          <button type="button" class="cat-tab" data-category="floral">ฟลอรัล</button>
+          <button type="button" class="cat-tab" data-category="citrus">ซิตรัส</button>
+          <button type="button" class="cat-tab" data-category="amber">แอมเบอร์ &amp; วานิลลา</button>
+        </div>
+      </div>
+
+      <div class="catalog-meta">
+        <span id="resultCount">แสดง 8 กลิ่น</span>
+        <label class="sort-box">
+          <span>เรียงลำดับ:</span>
+          <select id="sortSelect">
+            <option value="featured">แนะนำ</option>
+            <option value="price-asc">ราคา: น้อยไปมาก</option>
+            <option value="price-desc">ราคา: มากไปน้อย</option>
+            <option value="name">ชื่อกลิ่น (ก–ฮ / A–Z)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <h3>ไม่พบน้ำหอมที่ตรงกับเงื่อนไขการค้นหา</h3>
+        <p>ลองเปลี่ยนคำค้นหา หรือรีเซ็ตตัวกรองเพื่อดูน้ำหอมทั้งหมด</p>
+        <button type="button" class="btn btn-primary" id="resetFiltersBtn">รีเซ็ตตัวกรองทั้งหมด</button>
+      </div>
+    </div>
+  </main>
+
+  <section class="craft-section">
+    <div class="container craft-grid">
+      <div class="craft-card">
+        <span class="craft-step">01 · TOP NOTES</span>
+        <h3>กลิ่นเปิดสัมผัสแรก</h3>
+        <p>สกัดจากซิตรัส ชาขาว และสมุนไพรสด ให้ความรู้สึกตื่นตัวและมีชีวิตชีวาใน 15 นาทีแรก</p>
+      </div>
+      <div class="craft-card">
+        <span class="craft-step">02 · HEART NOTES</span>
+        <h3>หัวใจหลักของกลิ่น</h3>
+        <p>ผสานดอกไม้หายาก เครื่องเทศอ่อนๆ และใบชา ให้มิติที่ลึกซึ้งและบ่งบอกเอกลักษณ์เฉพาะตัว</p>
+      </div>
+      <div class="craft-card">
+        <span class="craft-step">03 · BASE NOTES</span>
+        <h3>ความอบอุ่นติดผิว</h3>
+        <p>ฐานไม้หอม แอมเบอร์ มัสก์ และวานิลลาธรรมชาติ ช่วยโอบอุ้มกลิ่นให้ละมุนยาวนานตลอดวัน</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-main">AURA ATELIER</div>
+        <p class="footer-copy">ร้านน้ำหอมลักชัวรีและกลิ่นระดับ Niche สำหรับทุกวันพิเศษของคุณ</p>
+      </div>
+      <div class="footer-info">
+        <span>บริการลูกค้า: ทุกวัน 09:00 – 21:00 น.</span>
+        <span>รับประกันสินค้าแท้ 100% · เปลี่ยน/คืนได้ภายใน 7 วัน</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="quickViewModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="ปิดหน้าต่าง">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="cartBackdrop" aria-hidden="true"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="ตะกร้าสินค้า">
+    <div class="cart-header">
+      <div>
+        <h3>ตะกร้าสินค้า</h3>
+        <p class="cart-sub" id="cartSubCount">0 รายการ</p>
+      </div>
+      <button type="button" class="icon-btn" id="closeCartBtn" aria-label="ปิดตะกร้า">&times;</button>
+    </div>
+
+    <div class="shipping-bar-wrap">
+      <div class="shipping-text" id="shippingText">ช้อปเพิ่มอีก ฿2,500 เพื่อรับสิทธิ์ส่งฟรีทั่วประเทศ</div>
+      <div class="shipping-track">
+        <div class="shipping-fill" id="shippingFill"></div>
+      </div>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-summary-row">
+        <span>ค่าจัดส่ง</span>
+        <span id="shippingFeeText">฿80</span>
+      </div>
+      <div class="cart-summary-row total">
+        <span>ยอดสุทธิ</span>
+        <span id="cartTotalText">฿0</span>
+      </div>
+      <button type="button" class="btn btn-primary btn-block" id="checkoutBtn">ดำเนินการสั่งซื้อ</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/products.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
